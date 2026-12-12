@@ -1,0 +1,30 @@
+# 示例配置文件 – 仅用于说明字段类型与默认值
+# 所有数值均为 **example**（示例）值，请在实际部署时自行替换
+
+# 当前时间戳（秒） – 生产环境请使用实时获取
+now_ts: 1700000000  # example: 2023-11-14 22:13:20 UTC
+
+# 证据最大允许老化时间（秒） – 默认 7 天
+max_evidence_age_seconds: 604800  # example: 7 days
+
+# 允许的未来时间偏差（秒） – 默认 5 分钟
+max_future_skew_seconds: 300  # example: 5 minutes
+
+# 各步骤的证据示例（实际使用时请由外部采集程序填充）
+evidence:
+  connector_verified:
+    status: ok
+    ts: 1699999900  # example timestamp
+    summary: "connector verified successfully"
+  pool_endpoint_added:
+    status: ok
+    ts: 1699999910
+  registry_routing_written:
+    status: pending
+    ts: 1699999920
+  dispatch_task_verified:
+    status: ok
+    ts: 1699999930
+  dashboard_synced:
+    status: ok
+    ts: 1699999940
